@@ -1,0 +1,22 @@
+# packed tile datasets (large; rebuild with build_image_dataset.py)
+painting_dataset/
+*.bin
+
+# generated collages / outputs
+*.png
+*.jpg
+*.jpeg
+*.pt
+*.npz
+*.npy
+!examples/*
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+
+# experiment logs
+wandb/

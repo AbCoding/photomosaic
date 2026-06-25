@@ -1,0 +1,8 @@
+torch
+numpy
+Pillow
+scipy
+streamlit
+
+# optional: only needed for `build_image_dataset.py --hf-dataset ...`
+# datasets
